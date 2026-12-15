@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "id": "usr_test_1",
+      "name": "Test Student One",
+      "email": "student1@test.edu",
+      "title": "HourX Student Member",
+      "avatar": "",
+      "bio": "",
+      "location": ""
+    },
+    {
+      "id": "usr_test_2",
+      "name": "Test Student Two",
+      "email": "student2@test.edu",
+      "title": "HourX Peer Teacher",
+      "avatar": "",
+      "bio": "",
+      "location": ""
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "name": "Test Python Basics",
+      "description": "Introductory Python variables and loops.",
+      "category": "Programming",
+      "level": "Beginner",
+      "teacherId": "usr_test_1",
+      "teacher": "Test Student One",
+      "teacherAvatar": "",
+      "creditsPerHour": 1.0,
+      "availability": "Mon 6 PM",
+      "learningOutcomes": ["Variables", "Loops"]
+    },
+    {
+      "id": 2,
+      "name": "Test Figma Wireframing",
+      "description": "Clean UI wireframes in Figma.",
+      "category": "Design",
+      "level": "Intermediate",
+      "teacherId": "usr_test_2",
+      "teacher": "Test Student Two",
+      "teacherAvatar": "",
+      "creditsPerHour": 1.5,
+      "availability": "Tue 4 PM",
+      "learningOutcomes": ["Frames", "Auto-layout"]
+    }
+  ],
+  "wallets": [
+    {
+      "id": "wal_test_1",
+      "userId": "usr_test_1",
+      "credits": 4.5,
+      "transactions": []
+    }
+  ],
+  "sessions": []
+}
