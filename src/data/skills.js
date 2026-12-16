@@ -1,8 +1,3 @@
-// src/data/skills.js
-// This file stores our mock skill data.
-// In a full-stack app, this data would come from a backend database,
-// but for our beginner React UI prototype, we keep it in a clean JavaScript array.
-
 export const mockSkills = [
   {
     id: 1,

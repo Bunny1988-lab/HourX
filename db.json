@@ -1,0 +1,365 @@
+{
+  "users": [
+    {
+      "id": "usr_101",
+      "name": "Aarav Sharma",
+      "email": "aarav@college.edu",
+      "title": "Computer Science Student & Tech Enthusiast",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+      "bio": "Passionate about Web Development, UI/UX, and learning new tools. Believer in time-banking and skill exchange!",
+      "location": "Delhi Technological University"
+    },
+    {
+      "id": "usr_102",
+      "name": "Rahul Sharma",
+      "email": "rahul@college.edu",
+      "title": "Python & Automation Mentor",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
+      "bio": "Helps beginners get comfortable with Python scripting and problem solving.",
+      "location": "Delhi Technological University"
+    },
+    {
+      "id": "usr_103",
+      "name": "Ananya Roy",
+      "email": "ananya@college.edu",
+      "title": "Product Design & Figma Lead",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "bio": "Loves clean typography, auto-layout, and interactive prototyping.",
+      "location": "Delhi Technological University"
+    },
+    {
+      "id": "usr_104",
+      "name": "David Miller",
+      "email": "david@college.edu",
+      "title": "Acoustic Guitarist",
+      "avatar": "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80",
+      "bio": "Teaching beginner chords and rhythm patterns on weekends.",
+      "location": "Delhi Technological University"
+    },
+    {
+      "id": "usr_105",
+      "name": "Priya Patel",
+      "email": "priya@college.edu",
+      "title": "Debate & Public Speaking Coach",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
+      "bio": "Helps students structure clear, confident project pitches.",
+      "location": "Delhi Technological University"
+    },
+    {
+      "id": "usr_106",
+      "name": "Vikram Mehta",
+      "email": "vikram@college.edu",
+      "title": "Data & Spreadsheet Specialist",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "bio": "Enjoys turning messy datasets into clear Excel dashboards.",
+      "location": "Delhi Technological University"
+    },
+    {
+      "id": "usr_107",
+      "name": "Siddharth Sen",
+      "email": "siddharth@college.edu",
+      "title": "Visual & Photo Editor",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+      "bio": "Creates posters, retouched portraits, and campus event graphics.",
+      "location": "Delhi Technological University"
+    },
+    {
+      "id": "usr_1797335766521",
+      "name": "Harry",
+      "email": "harry@gmail.com",
+      "title": "HourX Student Member",
+      "avatar": "",
+      "bio": "",
+      "location": ""
+    },
+    {
+      "id": "usr_1797335766527",
+      "name": "Harry",
+      "email": "harry@gmail.com",
+      "title": "HourX Student Member",
+      "avatar": "",
+      "bio": "",
+      "location": ""
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "name": "Python Fundamentals & Scripting",
+      "description": "Master variables, loops, data structures, and simple automation scripts in Python. Perfect for absolute beginners starting their coding journey.",
+      "category": "Programming",
+      "level": "Beginner",
+      "teacherId": "usr_102",
+      "teacher": "Rahul Sharma",
+      "teacherAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
+      "rating": 4.9,
+      "reviewsCount": 28,
+      "creditsPerHour": 1,
+      "availability": "Mon, Wed, Fri (6:00 PM - 8:00 PM)",
+      "learningOutcomes": [
+        "Understand Python syntax and basic data types",
+        "Write conditional statements and loops",
+        "Build simple script automations",
+        "Debug common beginner errors"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "UI/UX Design in Figma",
+      "description": "Learn how to create clean wireframes, interactive prototypes, and modern user interfaces using Figma best practices.",
+      "category": "Design",
+      "level": "Intermediate",
+      "teacherId": "usr_103",
+      "teacher": "Ananya Roy",
+      "teacherAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "rating": 4.8,
+      "reviewsCount": 34,
+      "creditsPerHour": 1.5,
+      "availability": "Tues, Thurs (4:00 PM - 6:00 PM)",
+      "learningOutcomes": [
+        "Figma frames, components, and auto-layout",
+        "Color theory and typography hierarchy",
+        "Designing responsive mobile & web screens",
+        "Creating clickable prototypes"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Acoustic Guitar Basics",
+      "description": "Learn essential guitar chords, strumming patterns, and basic fingerstyle to play your favorite popular songs.",
+      "category": "Music",
+      "level": "Beginner",
+      "teacherId": "usr_104",
+      "teacher": "David Miller",
+      "teacherAvatar": "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80",
+      "rating": 4.95,
+      "reviewsCount": 19,
+      "creditsPerHour": 1,
+      "availability": "Weekends (11:00 AM - 1:00 PM)",
+      "learningOutcomes": [
+        "Proper posture and hand positioning",
+        "Open chords (C, G, D, Em, Am)",
+        "Rhythm & strumming tempo",
+        "Reading simple song chord sheets"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Public Speaking & Pitching",
+      "description": "Overcome stage fear, improve vocal delivery, and structure compelling college project pitches or seminar speeches.",
+      "category": "Soft Skills",
+      "level": "All Levels",
+      "teacherId": "usr_105",
+      "teacher": "Priya Patel",
+      "teacherAvatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
+      "rating": 4.85,
+      "reviewsCount": 42,
+      "creditsPerHour": 1,
+      "availability": "Wed, Sat (5:00 PM - 7:00 PM)",
+      "learningOutcomes": [
+        "Body language and eye contact techniques",
+        "Structuring persuasive presentations",
+        "Managing pre-speech anxiety",
+        "Handling Q&A sessions with confidence"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Excel & Data Analysis",
+      "description": "Unlock VLOOKUP, XLOOKUP, Pivot Tables, conditional formatting, and data visualization tools for college reports.",
+      "category": "Business",
+      "level": "Intermediate",
+      "teacherId": "usr_106",
+      "teacher": "Vikram Mehta",
+      "teacherAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "rating": 4.75,
+      "reviewsCount": 22,
+      "creditsPerHour": 1.5,
+      "availability": "Mon, Thurs (7:00 PM - 9:00 PM)",
+      "learningOutcomes": [
+        "Advanced lookup formulas (VLOOKUP/XLOOKUP)",
+        "Building interactive Pivot Tables & Charts",
+        "Data cleaning and formatting",
+        "Automating basic calculations"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Photoshop Photo Editing",
+      "description": "Learn photo retouching, background removal, layer masks, and color grading for creative poster design.",
+      "category": "Design",
+      "level": "Beginner",
+      "teacherId": "usr_107",
+      "teacher": "Siddharth Sen",
+      "teacherAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+      "rating": 4.9,
+      "reviewsCount": 15,
+      "creditsPerHour": 1,
+      "availability": "Everyday (8:00 PM - 9:30 PM)",
+      "learningOutcomes": [
+        "Understanding layers and masks",
+        "Precise object selection tools",
+        "Color correction and grading",
+        "Exporting images for web & print"
+      ]
+    },
+    {
+      "name": "Basics of C programming",
+      "category": "Programming",
+      "level": "Beginner",
+      "teacherId": "usr_101",
+      "teacher": "Divyansh Thakur",
+      "teacherAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+      "rating": 5,
+      "reviewsCount": 1,
+      "creditsPerHour": 1,
+      "availability": "Sat & Sun (7:00 p.m to 8:00 p.m)",
+      "description": "Learners will experience a new way of learning C programming",
+      "learningOutcomes": [
+        "Fundamental concepts & practical hands-on examples",
+        "Interactive 1-on-1 Q&A session",
+        "Custom student learning resources"
+      ],
+      "id": 7
+    },
+    {
+      "name": "Basics of Java",
+      "category": "Programming",
+      "level": "Beginner",
+      "teacherId": "usr_101",
+      "teacher": "Divyansh Thakur",
+      "teacherAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+      "rating": 5,
+      "reviewsCount": 1,
+      "creditsPerHour": 1,
+      "availability": "Mon-wed (7:30) pm",
+      "description": "Learners will learn what Java can really do along side the basics",
+      "learningOutcomes": [
+        "Fundamental concepts & practical hands-on examples",
+        "Interactive 1-on-1 Q&A session",
+        "Custom student learning resources"
+      ],
+      "id": 8
+    },
+    {
+      "name": "Acoustic Guitar",
+      "category": "Music",
+      "level": "Beginner",
+      "teacherId": "usr_101",
+      "teacher": "Divyansh Thakur",
+      "teacherAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+      "rating": 5,
+      "reviewsCount": 1,
+      "creditsPerHour": 1,
+      "availability": "Thrusday (6:00 pm)",
+      "description": "Learners will learn a new music every time they get to the course",
+      "learningOutcomes": [
+        "Fundamental concepts & practical hands-on examples",
+        "Interactive 1-on-1 Q&A session",
+        "Custom student learning resources"
+      ],
+      "id": 9
+    },
+    {
+      "name": "Python Basics",
+      "category": "Programming",
+      "level": "Beginner",
+      "teacher": "Harry",
+      "teacherAvatar": "",
+      "rating": 5,
+      "reviewsCount": 1,
+      "creditsPerHour": 1,
+      "availability": "Mon-wed(7:30) pm",
+      "description": "Something usefull",
+      "learningOutcomes": [
+        "Fundamental concepts & practical hands-on examples",
+        "Interactive 1-on-1 Q&A session",
+        "Custom student learning resources"
+      ],
+      "teacherId": "usr_1797335766521",
+      "id": 10
+    }
+  ],
+  "wallets": [
+    {
+      "id": "wal_101",
+      "userId": "usr_101",
+      "credits": 4.5,
+      "transactions": [
+        {
+          "id": "tx_101",
+          "type": "EARNED",
+          "amount": 2,
+          "title": "Taught Photoshop Basics",
+          "student": "Siddharth Sen",
+          "date": "Yesterday at 3:30 PM"
+        },
+        {
+          "id": "tx_102",
+          "type": "SPENT",
+          "amount": 1,
+          "title": "Learned Python Fundamentals",
+          "teacher": "Rahul Sharma",
+          "date": "Aug 18, 2026"
+        },
+        {
+          "id": "tx_103",
+          "type": "EARNED",
+          "amount": 1.5,
+          "title": "Taught Excel Data Cleaning",
+          "student": "Priya Patel",
+          "date": "Aug 15, 2026"
+        },
+        {
+          "id": "tx_104",
+          "type": "SPENT",
+          "amount": 1,
+          "title": "Learned Public Speaking Prep",
+          "teacher": "Priya Patel",
+          "date": "Aug 12, 2026"
+        }
+      ]
+    },
+    {
+      "id": "wal_1797335767814",
+      "userId": "usr_1797335766521",
+      "credits": 5.5,
+      "transactions": [
+        {
+          "id": "tx_1797335876767_v3we",
+          "type": "EARNED",
+          "amount": 1,
+          "title": "Published Skill: Python Basics",
+          "skillId": 10,
+          "date": "2026-12-15T11:57:56.767Z"
+        }
+      ]
+    },
+    {
+      "id": "wal_1797335767818",
+      "userId": "usr_1797335766521",
+      "credits": 4.5,
+      "transactions": []
+    }
+  ],
+  "sessions": [
+    {
+      "id": "sess_01",
+      "skillId": 1,
+      "studentId": "usr_101",
+      "teacherId": "usr_102",
+      "creditsCost": 1,
+      "status": "confirmed",
+      "date": "Today, 6:00 PM - 7:00 PM"
+    },
+    {
+      "id": "sess_02",
+      "skillId": 2,
+      "studentId": "usr_101",
+      "teacherId": "usr_103",
+      "creditsCost": 1.5,
+      "status": "confirmed",
+      "date": "Tomorrow, 4:00 PM - 5:30 PM"
+    }
+  ]
+}

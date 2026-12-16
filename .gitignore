@@ -11,6 +11,9 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+.env.*.local
+src/test/integration/.tmp-test-db.json
 
 # Editor directories and files
 .vscode/*
