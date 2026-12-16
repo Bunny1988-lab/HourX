@@ -1,35 +1,39 @@
-// src/components/CreditBalance.jsx
-// What this file does: Displays the user's current Time Credit balance either as a small Navbar badge or a featured card.
-// React concepts: Components, Props, Conditional rendering based on props.
-
 import React from 'react';
+import { useSelector } from 'react-redux';
 import { Clock, TrendingUp } from 'lucide-react';
 
 export default function CreditBalance({ credits, variant = 'badge' }) {
-  // If variant is "card", render large interactive dashboard card
+  const reduxCredits = useSelector((state) => state.wallet.credits);
+  const displayCredits = credits !== undefined ? credits : reduxCredits;
+
   if (variant === 'card') {
     return (
-      <div className="credit-balance-card">
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <span style={{ fontSize: '0.9rem', opacity: 0.9, fontWeight: 600 }}>Your Balance</span>
-          <div style={{ background: 'rgba(255, 255, 255, 0.2)', padding: '6px 10px', borderRadius: '9999px', display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.8rem' }}>
-            <TrendingUp size={14} /> Active Timebank
+      <div className="rounded-xl bg-brand-700 text-surface p-7 shadow-md flex flex-col justify-between">
+        <div className="flex items-center justify-between gap-2">
+          <span className="text-sm font-semibold text-brand-100">Your Balance</span>
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-surface">
+            <TrendingUp size={13} aria-hidden="true" />
+            <span>Active Timebank</span>
           </div>
         </div>
 
-        <div className="balance-amount">{credits} Hours</div>
-        <p style={{ fontSize: '0.85rem', opacity: 0.85 }}>
+        <div className="font-display text-4xl font-semibold tracking-tight tabular-nums my-3">
+          {displayCredits} {displayCredits === 1 ? 'Hour' : 'Hours'}
+        </div>
+        <p className="text-sm text-brand-100 leading-relaxed">
           Time Credits earned by teaching skills. 1 Credit = 1 Hour of Learning.
         </p>
       </div>
     );
   }
 
-  // Default "badge" layout for Navbar header
   return (
-    <div className="credit-balance-badge" title="Your current Time Credits balance">
-      <Clock size={16} />
-      <span>{credits} Hours Credit</span>
+    <div
+      className="inline-flex items-center gap-2 rounded-full border border-sage-200 bg-sage-100 text-ink-dark px-3.5 py-1.5 text-xs sm:text-[0.84rem] font-semibold tabular-nums"
+      title="Your current Time Credits balance"
+    >
+      <Clock size={15} className="text-sage-600 shrink-0" aria-hidden="true" />
+      <span>{displayCredits} Hours Credit</span>
     </div>
   );
 }
